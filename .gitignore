@@ -1,0 +1,4 @@
+venv/
+logs/
+ANIME_RECOMMENDATION_SYSTEM.egg-info
+.env

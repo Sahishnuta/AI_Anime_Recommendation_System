@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "c:\Mili\DS_ML_LLMOps_Project\Anime_Recommendation_System\get_error.py", line 6, in <module>
+    import langchain_groq
+  File "C:\Mili\DS_ML_LLMOps_Project\Anime_Recommendation_System\venv\Lib\site-packages\langchain_groq\__init__.py", line 3, in <module>
+    from langchain_groq.chat_models import ChatGroq
+  File "C:\Mili\DS_ML_LLMOps_Project\Anime_Recommendation_System\venv\Lib\site-packages\langchain_groq\chat_models.py", line 15, in <module>
+    from langchain_core.language_models import (
+ImportError: cannot import name 'ModelProfile' from 'langchain_core.language_models' (C:\Mili\DS_ML_LLMOps_Project\Anime_Recommendation_System\venv\Lib\site-packages\langchain_core\language_models\__init__.py)
